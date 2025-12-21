@@ -75,4 +75,4 @@ with hands-on experience from industry internships, academic research, and natio
 ## 📫 Contact
 - 📧 Email: ericchen4411@gmail.com  
 - 🔗 LinkedIn: https://www.linkedin.com/in/azure0413  
-- 🧑‍💻 GitHub: https://github.com/Azure0413
+- 🧑‍💻 My Website: [https://github.com/Azure0413](https://azure0413.github.io/Resume/)
