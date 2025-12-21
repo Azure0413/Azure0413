@@ -18,6 +18,8 @@ with hands-on experience from industry internships, academic research, and natio
 ---
 
 ## 🔬 Research & Publications
+- **Master's Research**
+  *FDIR: Flow-Guided Dual-Stage Image Restoration Balancing Fidelity and Human-to-Machine Preference for Lossy Compression*  
 - **Journal Publication**  
   *Predicting Accident Severity on Taiwan Highways Using Machine Learning and ETC Data*  
   Journal of Advanced Transportation, 2025  
