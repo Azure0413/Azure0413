@@ -83,7 +83,7 @@ As an undergraduate, I used electronic toll records to predict the severity of h
 
 - Flow matching and generative models for image restoration
 - How message roles affect a language model’s ability to spot errors
-- Infrastructure and tools for integrating machine learning into applications
+- Infrastructure and tools for integrating machine learning into applications 
 
 ---
 
